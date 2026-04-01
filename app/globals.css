@@ -81,6 +81,7 @@ a {
   border-radius: 1.75rem;
   background: var(--surface);
   box-shadow: 0 16px 50px rgba(44, 30, 13, 0.08);
+  -webkit-backdrop-filter: blur(12px);
   backdrop-filter: blur(12px);
 }
 
